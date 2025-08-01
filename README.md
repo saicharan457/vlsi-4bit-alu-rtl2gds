@@ -22,3 +22,4 @@ This project implements a custom 4-bit ALU, covering the entire VLSI Physical De
 
 ## 👨‍💻 Author
 Charan K.
+# vlsi-4bit-alu-rtl2gds
