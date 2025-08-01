@@ -23,3 +23,17 @@ This project implements a custom 4-bit ALU, covering the entire VLSI Physical De
 ## 👨‍💻 Author
 Charan K.
 # vlsi-4bit-alu-rtl2gds
+
+
+## 🔍 Simulation Output
+A B SEL Y C Z
+3 2 000 5 0 0
+7 2 001 5 0 0
+5 3 010 1 0 0
+5 3 011 7 0 0
+6 3 100 5 0 0
+9 0 101 6 0 0
+2 0 110 4 0 0
+
+
+
